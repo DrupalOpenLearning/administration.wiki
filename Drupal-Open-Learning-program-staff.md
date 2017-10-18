@@ -1,4 +1,3 @@
-## Operations
 We are in the process of solidifying these roles here - https://github.com/DrupalOpenLearning/administration/issues/1
 
 The following activities are necessary to keep both the program and associated website(s) operational and sustainable. 
