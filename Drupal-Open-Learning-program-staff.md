@@ -3,8 +3,8 @@ We are in the process of solidifying these roles here - https://github.com/Drupa
 The following activities are necessary to keep both the program and associated website(s) operational and sustainable. 
 
 **Budget/Funding sources**
-- Direct funding via Individual donations, Corporate sponsorships, and Grants
-- Project funds - TBD % of each project will be allocated as overhead
+- Direct funding via Individual donations and Corporate sponsorships
+- Project funds - TBD % of each project and program will be allocated as overhead
 
 ### Program Managers
 #### Responsibilities
@@ -17,7 +17,7 @@ The following activities are necessary to keep both the program and associated w
 #### Who 
 - Leads - Gus Austin (@gusaus), Daniel Pickering (@ikit-claw) 
 - Apprentice / Intern  - TBD
-- Budgeted time estimate – 20 hrs /wk
+- Budgeted time estimate – 30 hrs /wk
 
 ### Operations Coordinator 
 #### Responsibilities
@@ -41,4 +41,4 @@ The following activities are necessary to keep both the program and associated w
 #### Who 
 - Adviser / Mentor - Daniel Pickering (@ikit-claw) & David Fusco (@djfusco)
 - Apprentice / Intern  - TBD
-- Budgeted time estimate – TBD
+- Budgeted time estimate – 2.5  hrs /wk
