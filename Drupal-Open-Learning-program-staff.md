@@ -15,7 +15,7 @@ The following activities are necessary to keep both the program and associated w
 
 
 #### Who 
-- Leads - Gus Austin (@gusaus), Daniel Pickering (@ikit-claw) 
+- Leads - Gus Austin (@gusaus), Daniel Pickering (@ikit-claw), Mark Milutinovic (@mmilutinovic1313), [ ] (@lyndsey) 
 - Apprentice / Intern  - TBD
 - Budgeted time estimate – 30 hrs /wk
 
