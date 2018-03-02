@@ -15,9 +15,9 @@ The following activities are necessary to keep both the program and associated w
 
 
 #### Who 
-- Leads - Gus Austin (@gusaus), Daniel Pickering (@ikit-claw), Mark Milutinovic (@mmilutinovic1313), [ ] (@lyndsey) 
+- Leads - Daniel Pickering (@ikit-claw), Charles Leverington (@cleverington), Gus Austin (@gusaus) 
 - Apprentice / Intern  - TBD
-- Budgeted time estimate – 30 hrs /wk
+- Budgeted time estimate – 20 - 40 hrs /wk
 
 ### Operations Coordinator 
 #### Responsibilities
@@ -32,13 +32,3 @@ The following activities are necessary to keep both the program and associated w
 - Budgeted time estimate - 2.5  hrs /wk
 - Notes - Ideally we’d would work closely with the Sponsorship Coordinator for the DA/DCI. Same people would most likely be able to secure funds (and get paid) on internal and partner projects.
 
-### Technology Manager/SysAdmin
-#### Responsibilities
-- Setting up and managing ELMS on AWS.
-- Updates and Maintains AWS instances.
-- Monitors for Security Updates.
-
-#### Who 
-- Adviser / Mentor - Daniel Pickering (@ikit-claw) & David Fusco (@djfusco)
-- Apprentice / Intern  - TBD
-- Budgeted time estimate – 2.5  hrs /wk
