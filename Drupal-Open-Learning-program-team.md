@@ -10,7 +10,7 @@ The following activities are necessary to keep both the program and associated w
 #### Responsibilities
 - Manages existing programs, directs development work, builds relationships, coordinates effort
 - Outreach to potential projects, community initiatives, and contributors
-- Blog posts, newsletters, and other promotional activities
+- Blog posts, newsletters, social media and other promotional activities
 - Internal documentation and process docs
 
 
