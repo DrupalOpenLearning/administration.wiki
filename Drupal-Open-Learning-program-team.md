@@ -5,6 +5,7 @@ The following activities are necessary to keep both the program and associated w
 **Budget/Funding sources**
 - Direct funding via Individual donations and Corporate sponsorships
 - Project funds - TBD % of each project and program will be allocated as overhead
+- Event and sprint funds - TBD % of any local chapter, related event or sprint
 
 ### Program Managers
 #### Responsibilities
